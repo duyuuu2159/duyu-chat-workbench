@@ -1,6 +1,8 @@
+<img src="./docs/duyu-cover.webp" width="100%" alt="图像与视频">
+
 # Duyu Chat 工作台
 
-[English](README.md) | [简体中文](README.zh-CN.md)
+[English](README.md)　·　**[预览](#start-here)**　·　[项目目录](https://github.com/duyuuu2159/duyuuu2159/blob/main/PROJECTS.zh-CN.md)
 
 这是一个原创开源集成包，用于把生图、改图与视频工作台接入现有 duyuuu.com 网站。它为现有 Next.js 网站增加 `/codex` 页面，并为已有服务端 AI 中转扩展异步视频任务能力。
 
@@ -11,6 +13,8 @@
 - `tests/duyu-chat-video-api-smoke.mjs`：零第三方依赖的 Node smoke test，使用本机 mock provider，不请求 duyuuu.com 或真实 AI 服务。
 - `preview/duyu-chat-preview.html`：可独立打开的静态视觉预览，不会调用线上 API。
 - `overlay/duyuuu-projects-1215/CODEX-WORKBENCH-HANDOFF.md`：部署与验证交接说明。
+
+<a name="start-here"></a>
 
 ## 预览
 
@@ -61,3 +65,7 @@ API 源码已通过 `node --check`，隔离视频 smoke 从 `queued → running 
 ## 许可证
 
 本工作台原创集成代码采用 MIT 协议，详见 `LICENSE`。供应商服务仍须遵循其自身条款；仓库不包含供应商 SDK 或品牌素材。
+
+---
+
+接着逛　·　[AgentNest](https://github.com/duyuuu2159/yuchao) — 会话检索

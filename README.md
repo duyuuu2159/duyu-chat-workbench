@@ -1,6 +1,8 @@
+<img src="./docs/duyu-cover.webp" width="100%" alt="Image & video">
+
 # Duyu Chat Workbench
 
-[English](README.md) | [简体中文](README.zh-CN.md)
+[简体中文](README.zh-CN.md)　·　**[Preview](#start-here)**　·　[All projects](https://github.com/duyuuu2159/duyuuu2159/blob/main/PROJECTS.md)
 
 An original, open-source integration kit for the Duyu Chat image, image-edit, and video workbench. It adds the `/codex` experience to the existing duyuuu.com Next.js site and extends its existing server-side AI relay with asynchronous video jobs.
 
@@ -11,6 +13,8 @@ An original, open-source integration kit for the Duyu Chat image, image-edit, an
 - `tests/duyu-chat-video-api-smoke.mjs`: dependency-free Node smoke test using a local mock provider; no requests go to duyuuu.com or a real AI provider.
 - `preview/duyu-chat-preview.html`: standalone visual preview. It is intentionally static and does not call production APIs.
 - `overlay/duyuuu-projects-1215/CODEX-WORKBENCH-HANDOFF.md`: integration and verification handoff.
+
+<a name="start-here"></a>
 
 ## Preview
 
@@ -61,3 +65,7 @@ The API source passed `node --check`. The isolated video smoke passed with `queu
 ## License
 
 Original workbench integration code is licensed under MIT; see `LICENSE`. The provider service remains subject to its own terms; no provider SDK or brand assets are bundled.
+
+---
+
+Explore next　·　[AgentNest](https://github.com/duyuuu2159/yuchao) — Session search
